@@ -1,22 +1,21 @@
 ## Hi there 👋
 
-🤖 AlgoBulls is a state-of-the-art algorithmic trading platform. We are on a mission to build world's most user-friendly and advanced Algorithmic Trading Platform - both for Individuals and Businesses.
-Check out more on our [website](https://algobulls.com/build).
+🤖 Vega Algos is a state-of-the-art algorithmic trading platform. We are on a mission to build world's most user-friendly and advanced Algorithmic Trading Platform - both for Individuals and Businesses.
+Check out more on our [website](https://vegaalgos.com).
 
 🙋‍♀️ We are committed to creating a community where everyone can learn and experiment about algorithmic trading, whether you are a novice or an expert!
 
 ----
 
 Our Main GitHub Repos:
-- 🐍 [pyalgotrading](https://github.com/algobulls/pyalgotrading): Official Python Package for Algorithmic Trading APIs powered by AlgoBulls
-- 🐍 [pyalgostrategypool](https://github.com/algobulls/pyalgostrategypool): Official pool of Algorithmic Trading Strategies powered by the AlgoBulls Platform
+- 🐍 [pyalgotrading](https://github.com/vegaalgos/pyalgotrading): Official Python Package for Algorithmic Trading APIs powered by our platform
+- 🐍 [pyalgostrategypool](https://github.com/vegaalgos/pyalgostrategypool): Official pool of Algorithmic Trading Strategies powered by our platform
 
 ----
 
 Useful Links:
 - 👩‍💻 [Official Slack Community for Algo Trader Enthusiasts](https://join.slack.com/t/algotradingninjas/shared_invite/zt-234npz3lu-A1f55maTr~j0tOIoxWA5hA)
-- 🌈 FREE Jupyter Notebooks with working algorithmic trading strategies across NASDAQ, NYSE, NSE exchanges - [nbviewer link](https://nbviewer.org/github/algobulls/pyalgotrading/tree/master/jupyter/)
-- 🌈 Run algorithmic trading strategies on our Web Based Platform - [Python Build Web](https://build.algobulls.com). Get started for FREE!
+- 🌈 FREE Jupyter Notebooks with working algorithmic trading strategies across NASDAQ, NYSE, NSE exchanges - [nbviewer link](https://nbviewer.org/github/vegaalgos/pyalgotrading/tree/master/jupyter/)
 
 ----
 
