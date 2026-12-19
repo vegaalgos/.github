@@ -8,9 +8,10 @@ Check out more on our [website](https://vegaalgos.com).
 ----
 
 Our Main GitHub Repos:
-- 🐍 [pyalgotrading](https://github.com/vegaalgos/pyalgotrading): Official Python Package for Algorithmic Trading APIs powered by our platform
-- 🐍 [pyalgostrategypool](https://github.com/vegaalgos/pyalgostrategypool): Official pool of Algorithmic Trading Strategies powered by our platform
+- 🐍 [pyalgotrading](https://github.com/vegaalgos/pyalgotrading): Python Package for Algorithmic Trading APIs
+- 🐍 [pyalgostrategypool](https://github.com/vegaalgos/pyalgostrategypool): Pool of Algorithmic Trading Strategies
 
+NOTE: BOTH PACKAGES ARE NOT MAINTAINED ACTIVELY
 ----
 
 Useful Links:
